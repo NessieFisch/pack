@@ -1,0 +1,27 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "cases": [
+   {
+    "when": "benediction",
+    "model": {
+     "type": "minecraft:model",
+     "model": "soulbound:item/benediction"
+    }
+   },
+   {
+    "when": "malediction",
+    "model": {
+     "type": "minecraft:model",
+     "model": "soulbound:item/malediction"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "minecraft:item/netherite_sword"
+  }
+ }
+}
